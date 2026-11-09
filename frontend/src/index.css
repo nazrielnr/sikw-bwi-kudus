@@ -1,0 +1,443 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Geist Variable', sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    /* Gaya Apple: abu-putih #F5F5F7, tinta grafit #1D1D1F, abu sekunder, tanpa warna merek biru */
+    --background: oklch(0.97 0.002 285);
+    --foreground: oklch(0.22 0.004 285);
+    --card: oklch(0.995 0.001 285);
+    --card-foreground: oklch(0.22 0.004 285);
+    --popover: oklch(0.995 0.001 285);
+    --popover-foreground: oklch(0.22 0.004 285);
+    --primary: oklch(0.25 0.004 285);
+    --primary-foreground: oklch(0.985 0.001 285);
+    --secondary: oklch(0.945 0.002 285);
+    --secondary-foreground: oklch(0.3 0.004 285);
+    --muted: oklch(0.953 0.002 285);
+    --muted-foreground: oklch(0.52 0.006 285);
+    --accent: oklch(0.935 0.003 285);
+    --accent-foreground: oklch(0.25 0.004 285);
+    --destructive: oklch(0.62 0.22 27);
+    --border: oklch(0.91 0.003 285);
+    --input: oklch(0.87 0.004 285);
+    --ring: oklch(0.6 0.008 285);
+    --chart-1: oklch(0.3 0.005 285);
+    --chart-2: oklch(0.78 0.15 70);
+    --chart-3: oklch(0.62 0.006 285);
+    --chart-4: oklch(0.72 0.17 150);
+    --chart-5: oklch(0.8 0.004 285);
+    --gold: oklch(0.78 0.13 75);
+    --radius: 0.75rem;
+    --sidebar: oklch(0.935 0.003 285);
+    --sidebar-foreground: oklch(0.3 0.004 285);
+    --sidebar-primary: oklch(0.25 0.004 285);
+    --sidebar-primary-foreground: oklch(0.985 0.001 285);
+    --sidebar-accent: oklch(0.89 0.003 285);
+    --sidebar-accent-foreground: oklch(0.2 0.004 285);
+    --sidebar-border: oklch(0.88 0.003 285);
+    --sidebar-ring: oklch(0.6 0.008 285);
+    --shadow-card: 0 1px 2px oklch(0.2 0.004 285 / 0.04), 0 8px 24px -10px oklch(0.2 0.004 285 / 0.08);
+}
+
+.dark {
+    --background: oklch(0.2 0.004 285);
+    --foreground: oklch(0.95 0.002 285);
+    --card: oklch(0.255 0.004 285);
+    --card-foreground: oklch(0.95 0.002 285);
+    --popover: oklch(0.285 0.004 285);
+    --popover-foreground: oklch(0.95 0.002 285);
+    --primary: oklch(0.96 0.002 285);
+    --primary-foreground: oklch(0.22 0.004 285);
+    --secondary: oklch(0.3 0.004 285);
+    --secondary-foreground: oklch(0.95 0.002 285);
+    --muted: oklch(0.28 0.004 285);
+    --muted-foreground: oklch(0.7 0.006 285);
+    --accent: oklch(0.32 0.004 285);
+    --accent-foreground: oklch(0.96 0.002 285);
+    --destructive: oklch(0.7 0.19 25);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 14%);
+    --ring: oklch(0.7 0.008 285);
+    --chart-1: oklch(0.96 0.002 285);
+    --chart-2: oklch(0.8 0.14 72);
+    --chart-3: oklch(0.65 0.006 285);
+    --chart-4: oklch(0.76 0.17 150);
+    --chart-5: oklch(0.5 0.005 285);
+    --gold: oklch(0.8 0.13 75);
+    --sidebar: oklch(0.165 0.004 285);
+    --sidebar-foreground: oklch(0.88 0.003 285);
+    --sidebar-primary: oklch(0.96 0.002 285);
+    --sidebar-primary-foreground: oklch(0.2 0.004 285);
+    --sidebar-accent: oklch(0.255 0.004 285);
+    --sidebar-accent-foreground: oklch(0.97 0.002 285);
+    --sidebar-border: oklch(1 0 0 / 8%);
+    --sidebar-ring: oklch(0.7 0.008 285);
+    --shadow-card: 0 1px 0 oklch(1 0 0 / 3%) inset, 0 10px 28px -16px oklch(0 0 0 / 0.5);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+  /* Scrollbar kustom: tipis, transparan sampai di-hover, mengikuti tema */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: oklch(from var(--foreground) l c h / 0.22) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  *::-webkit-scrollbar-thumb {
+    background-color: oklch(from var(--foreground) l c h / 0.18);
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background-clip: content-box;
+    transition: background-color 0.2s;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: oklch(from var(--primary) l c h / 0.7);
+    background-clip: content-box;
+  }
+  *::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+  /* Sidebar tetap tanpa scrollbar terlihat */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  ::selection {
+    background: oklch(from var(--gold) l c h / 0.35);
+  }
+  html {
+    @apply font-sans;
+  }
+  h1, h2, h3 {
+    letter-spacing: -0.015em;
+  }
+}
+
+@layer utilities {
+  /* Pola grid halus untuk panel brand */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, oklch(1 0 0 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(1 0 0 / 0.06) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .text-gold {
+    color: var(--gold);
+  }
+  .bg-gold {
+    background-color: var(--gold);
+  }
+  /* Garis emas tipis sebagai penanda kemewahan */
+  .gold-rule {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0.6;
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  /* Diagonal hatch used for tracks and chart fills */
+  .bg-hatch {
+    background-image: repeating-linear-gradient(
+      135deg,
+      oklch(from currentColor l c h / 0.18) 0 1px,
+      transparent 1px 5px
+    );
+  }
+}
+
+/* ---- Cetak / PDF: dokumen resmi (kop surat, tipografi serif, tabel ala buku akuntansi, nomor halaman) ---- */
+@page {
+  size: A4 portrait;
+  margin: 16mm 16mm 20mm;
+  @bottom-left {
+    content: "SIKW-BWI Kudus · Dokumen internal";
+    font: 7.5pt "Georgia", "Times New Roman", serif;
+    color: #666;
+    border-top: 0.4pt solid #bbb;
+    padding-top: 2mm;
+    vertical-align: top;
+  }
+  @bottom-right {
+    content: "Halaman " counter(page) " dari " counter(pages);
+    font: 7.5pt "Georgia", "Times New Roman", serif;
+    color: #666;
+    border-top: 0.4pt solid #bbb;
+    padding-top: 2mm;
+    vertical-align: top;
+  }
+}
+@page wide {
+  size: A4 landscape;
+  margin: 14mm 14mm 18mm;
+  @bottom-left {
+    content: "SIKW-BWI Kudus · Dokumen internal";
+    font: 7.5pt "Georgia", "Times New Roman", serif;
+    color: #666;
+    border-top: 0.4pt solid #bbb;
+    padding-top: 2mm;
+    vertical-align: top;
+  }
+  @bottom-right {
+    content: "Halaman " counter(page) " dari " counter(pages);
+    font: 7.5pt "Georgia", "Times New Roman", serif;
+    color: #666;
+    border-top: 0.4pt solid #bbb;
+    padding-top: 2mm;
+    vertical-align: top;
+  }
+}
+@media print {
+  .print-landscape {
+    page: wide;
+  }
+  html,
+  body {
+    background: #fff !important;
+    font-family: "Georgia", "Source Serif 4", "Times New Roman", "Liberation Serif", serif !important;
+    font-size: 10pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  /* semua hitam di atas putih, tanpa latar/bayangan */
+  body *,
+  body *::before,
+  body *::after {
+    color: #111 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    font-family: inherit !important;
+  }
+  /* buang chrome aplikasi */
+  [data-slot="sidebar-gap"],
+  [data-slot="sidebar-container"],
+  [data-slot="sidebar-trigger"],
+  [data-slot="sidebar-rail"],
+  [data-sonner-toaster],
+  button,
+  [role="tablist"],
+  [data-slot="pagination"],
+  svg {
+    display: none !important;
+  }
+  /* aksi kartu disembunyikan, kecuali status (mis. "Seimbang") yang harus ikut tercetak */
+  [data-slot="card-action"]:not(:has([role="status"])) {
+    display: none !important;
+  }
+  [data-slot="card-action"] [role="status"] {
+    padding: 0 !important;
+    font-size: 8.5pt !important;
+    font-style: italic;
+  }
+  [data-slot="sidebar-wrapper"] {
+    display: block !important;
+    min-height: 0 !important;
+  }
+  [data-slot="sidebar-inset"],
+  [data-slot="sidebar-inset"] > div {
+    margin: 0 !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+  }
+  a {
+    text-decoration: none !important;
+  }
+
+  /* kop surat: logo + identitas, garis ganda tebal-tipis */
+  .print-kop {
+    margin-bottom: 6mm;
+  }
+  .print-kop .kop-instansi {
+    font-size: 15pt !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .print-kop .kop-sistem {
+    font-size: 9.5pt !important;
+    letter-spacing: 0.06em;
+    color: #444 !important;
+  }
+  .print-kop .kop-rule {
+    margin-top: 3mm;
+    border-top: 2.2pt solid #111;
+    border-bottom: 0.6pt solid #111;
+    height: 1.2mm;
+  }
+  .print-kop .kop-meta {
+    padding-top: 1.5mm;
+    text-align: right;
+    font-size: 8pt !important;
+    font-style: italic;
+    color: #555 !important;
+  }
+
+  /* judul dokumen: huruf kapital, di tengah, garis tipis di bawahnya */
+  h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 13.5pt !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    margin: 2mm 0 0;
+  }
+  h1 + p {
+    text-align: center;
+    max-width: none !important;
+    font-size: 9.5pt !important;
+    font-style: italic;
+    color: #444 !important;
+    margin: 1mm 0 0;
+    padding-bottom: 3mm;
+    border-bottom: 0.5pt solid #999;
+  }
+
+  /* kartu hanya pembungkus; judul kartu jadi sub-judul bagian */
+  [data-slot="card"] {
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    gap: 3pt !important;
+    margin-top: 9pt;
+    break-inside: auto;
+  }
+  [data-slot="card-header"],
+  [data-slot="card-content"] {
+    padding: 0 !important;
+    border: 0 !important;
+  }
+  [data-slot="card-title"] {
+    font-size: 11pt !important;
+    font-weight: 700 !important;
+    padding-bottom: 1.5pt;
+    border-bottom: 0.8pt solid #111;
+  }
+  [data-slot="card-description"] {
+    font-size: 8.5pt !important;
+    font-style: italic;
+    color: #555 !important;
+  }
+  [data-slot="badge"] {
+    border: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    font-size: inherit !important;
+  }
+
+  /* tabel: header berlatar abu muda, garis tipis, angka rata kanan */
+  [data-slot="table-container"] {
+    overflow: visible !important;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9pt;
+    font-variant-numeric: tabular-nums;
+  }
+  th,
+  td {
+    border: 0 !important;
+    border-bottom: 0.4pt solid #bbb !important;
+    padding: 2.6pt 5pt !important;
+    height: auto !important;
+    white-space: normal !important;
+  }
+  th:first-child,
+  td:first-child {
+    padding-left: 5pt !important;
+  }
+  th:last-child,
+  td:last-child {
+    padding-right: 5pt !important;
+  }
+  thead th {
+    font-size: 8pt !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.06em;
+    background: #ececec !important;
+    border-top: 1pt solid #111 !important;
+    border-bottom: 1pt solid #111 !important;
+  }
+  tbody tr:nth-child(even) td {
+    background: #f8f8f8 !important;
+  }
+  tfoot td {
+    font-weight: 700 !important;
+    background: #ececec !important;
+    border-top: 1pt solid #111 !important;
+    border-bottom: 2.5pt double #111 !important;
+  }
+  thead {
+    display: table-header-group;
+  }
+  tfoot {
+    display: table-footer-group;
+  }
+  tr {
+    break-inside: avoid;
+  }
+}

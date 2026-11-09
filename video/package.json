@@ -1,0 +1,33 @@
+{
+  "name": "sikw-video-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "tts": "node scripts/gen-audio.mjs",
+    "sfx": "node scripts/gen-sfx.mjs",
+    "record": "node record/record.mjs",
+    "mix": "node scripts/mix-audio.mjs",
+    "render": "npm run mix && mkdir -p .tmp && TMPDIR=$PWD/.tmp nice -n 10 remotion render Demo out/tutorial.mp4 --gl=angle-egl --concurrency=2 --offthreadvideo-cache-size-in-bytes=536870912 --offthreadvideo-threads=1 --crf=18 --jpeg-quality=92"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.541",
+    "@remotion/media-utils": "4.0.541",
+    "@remotion/player": "4.0.541",
+    "@remotion/three": "^4.0.541",
+    "@remotion/transitions": "^4.0.541",
+    "@types/three": "^0.187.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.541",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "19.3.0",
+    "playwright-core": "^1.65.0",
+    "typescript": "5.9.3"
+  }
+}

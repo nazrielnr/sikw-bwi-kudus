@@ -1,0 +1,21 @@
+{
+  "name": "SIKW-BWI Kudus — Sistem Informasi Keuangan Wakaf",
+  "short_name": "SIKW-BWI",
+  "description": "Pengelolaan keuangan dan aset wakaf BWI Kabupaten Kudus.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#1c1c1e",
+  "theme_color": "#1c1c1e",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Catat Penerimaan", "short_name": "Penerimaan", "url": "/penerimaan/new", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Catat Pengeluaran", "short_name": "Pengeluaran", "url": "/pengeluaran/new", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

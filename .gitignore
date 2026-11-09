@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+dist-ssr/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.env.local
+.dev.vars
+*.dev.vars
+*.local
+
+# Cloudflare / Vercel
+.wrangler/
+.vercel/
+
+# Logs
+*.log
+_logs/
+
+# Python (video tooling: edge-tts)
+.venv/
+__pycache__/
+*.pyc
+
+# Generated media (reproducible via video/scripts + video/record)
+video/out/
+video/record/
+video/.tmp/
+video/public/audio/
+video/public/clips/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
