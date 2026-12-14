@@ -28,6 +28,8 @@ import {
 import { Textarea } from "@/components/ui/textarea"
 import { ApiClientError, categoriesApi, transactionsApi, wakifApi } from "@/services/api"
 import { normalizeList, normalizePaginated } from "@/services/api"
+import { CategoryAddButton } from "@/components/shared/CategoryDialog"
+import { useAuth } from "@/auth/auth-context"
 import { queryKeys } from "@/services/query-keys"
 import { formatRupiah, parseRupiahInput, todayISO } from "@/lib/format"
 import type {
@@ -87,6 +89,7 @@ function toFormValues(existing?: Transaction | null): FormValues {
 
 export function TransactionForm({ transactionType, existing }: TransactionFormProps) {
   const navigate = useNavigate()
+  const { hasRole } = useAuth()
   const queryClient = useQueryClient()
   const isEdit = existing != null
   const [amountDisplay, setAmountDisplay] = useState(
@@ -247,7 +250,17 @@ export function TransactionForm({ transactionType, existing }: TransactionFormPr
             </div>
 
             <Field data-invalid={errors.category_id ? true : undefined}>
-              <FieldLabel>Kategori</FieldLabel>
+              <div className="flex items-center justify-between gap-2">
+                <FieldLabel>Kategori</FieldLabel>
+                {hasRole("admin", "bendahara") ? (
+                  <CategoryAddButton
+                    transactionType={transactionType}
+                    variant="ghost"
+                    size="xs"
+                    onCreated={(c) => form.setValue("category_id", String(c.id), { shouldValidate: true })}
+                  />
+                ) : null}
+              </div>
               <FieldControl>
                 <Controller
                   control={form.control}

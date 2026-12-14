@@ -214,6 +214,15 @@ export async function categoriesApi(params?: {
   return pickArray(raw) as TransactionCategory[]
 }
 
+export const transactionCategoriesApi = {
+  create: (data: {
+    name: string
+    transaction_type: "penerimaan" | "pengeluaran"
+    default_account_id: number
+    description?: string | null
+  }) => post<TransactionCategory>("/transaction-categories", data),
+}
+
 // ---------- Assets ----------
 export const assetsApi = {
   list: (params?: { q?: string; asset_type?: string; status?: string; page?: number; limit?: number }) =>
@@ -234,7 +243,7 @@ export const assetsApi = {
 
 // ---------- Accounting ----------
 export const accountsApi = {
-  list: (params?: { q?: string; account_type?: string }) =>
+  list: (params?: { q?: string; account_type?: string; is_active?: string }) =>
     get<Account[] | Paginated<Account>>("/accounts", params),
   create: (data: { code: string; name: string; account_type: string; parent_id?: string | null }) =>
     post<Account>("/accounts", data),

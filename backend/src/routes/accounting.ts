@@ -88,7 +88,7 @@ accountingRoutes.get("/transaction-categories/:id", async (c) => {
   return c.json({ success: true, data: cat });
 });
 
-accountingRoutes.post("/transaction-categories", requireRoles("admin"), async (c) => {
+accountingRoutes.post("/transaction-categories", requireRoles("admin", "bendahara"), async (c) => {
   const body = await c.req.json().catch(() => null);
   const parsed = categorySchema.safeParse(body);
   if (!parsed.success) throw badRequest(parsed.error.issues[0]?.message ?? "Invalid input");

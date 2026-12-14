@@ -17,6 +17,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import {
   DropdownMenu,
   DropdownMenuContent,
+  DropdownMenuGroup,
   DropdownMenuItem,
   DropdownMenuLabel,
   DropdownMenuSeparator,
@@ -205,15 +206,17 @@ export function Header() {
                 }
               />
               <DropdownMenuContent align="end" className="w-60 rounded-xl p-1.5">
-                <DropdownMenuLabel>
-                  <div className="flex flex-col gap-0.5">
-                    <span className="text-sm font-medium text-foreground">{user.name}</span>
-                    <span className="text-xs font-normal text-muted-foreground">{user.email}</span>
-                    <span className="mt-1 w-fit rounded-md bg-gold/20 px-2 py-0.5 text-[11px] font-semibold text-[oklch(0.45_0.09_80)] dark:text-gold">
-                      {roleLabel(user.role)}
-                    </span>
-                  </div>
-                </DropdownMenuLabel>
+                <DropdownMenuGroup>
+                  <DropdownMenuLabel>
+                    <div className="flex flex-col gap-0.5">
+                      <span className="text-sm font-medium text-foreground">{user.name}</span>
+                      <span className="text-xs font-normal text-muted-foreground">{user.email}</span>
+                      <span className="mt-1 w-fit rounded-md bg-gold/20 px-2 py-0.5 text-[11px] font-semibold text-[oklch(0.45_0.09_80)] dark:text-gold">
+                        {roleLabel(user.role)}
+                      </span>
+                    </div>
+                  </DropdownMenuLabel>
+                </DropdownMenuGroup>
                 <DropdownMenuSeparator />
                 <DropdownMenuItem render={<Link to="/settings" />} className="rounded-lg py-2">
                   <SettingsIcon />

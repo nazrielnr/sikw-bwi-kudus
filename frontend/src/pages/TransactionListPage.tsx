@@ -14,6 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { useAuth } from "@/auth/auth-context"
+import { CategoryAddButton } from "@/components/shared/CategoryDialog"
 import { categoriesApi, normalizeList, transactionsApi } from "@/services/api"
 import { normalizePaginated } from "@/services/api"
 import { queryKeys } from "@/services/query-keys"
@@ -129,10 +130,13 @@ export default function TransactionListPage({ transactionType }: TransactionList
         }
         actions={
           canCreate ? (
-            <Button size="sm" onClick={() => navigate(`/${transactionType}/new`)}>
-              <PlusIcon data-icon="inline-start" />
-              {isPenerimaan ? "Catat Penerimaan" : "Catat Pengeluaran"}
-            </Button>
+            <>
+              <CategoryAddButton transactionType={transactionType} />
+              <Button size="sm" onClick={() => navigate(`/${transactionType}/new`)}>
+                <PlusIcon data-icon="inline-start" />
+                {isPenerimaan ? "Catat Penerimaan" : "Catat Pengeluaran"}
+              </Button>
+            </>
           ) : null
         }
       />
