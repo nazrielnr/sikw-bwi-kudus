@@ -132,7 +132,7 @@ export default function AssetFormPage() {
         eyebrow="Aset Wakaf"
         title={isEdit ? "Ubah Aset" : "Aset Baru"}
         highlight={{ label: "Nilai Perolehan", value: formatRupiah(form.watch("acquisition_value") ?? 0) }}
-        description="Lengkapi informasi aset wakaf yang dikelola BWI Kabupaten Kudus. Nilai dalam rupiah (bilangan bulat)."
+        description="Lengkapi informasi aset wakaf yang dikelola melalui WAKSYA.ID. Nilai dalam rupiah (bilangan bulat)."
         actions={
           <>
             <Button type="submit" disabled={pending}>

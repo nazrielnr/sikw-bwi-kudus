@@ -219,8 +219,8 @@ export function buildPrintHtml(root: Element, meta: PrintMeta): { html: string; 
   const html = `<!doctype html><html lang="id"><head><meta charset="utf-8"><title>${esc(title)} — ${esc(meta.org)}</title>
 <style>${CSS(wide, footL)}</style></head><body>
 <header class="mast">
-  <img src="${location.origin}/logo-bwi.png" alt="">
-  <div class="org"><b>${esc(meta.org)}</b><span>Sistem Informasi Keuangan Wakaf</span></div>
+  <img src="${location.origin}/logo-waksya.png" alt="">
+  <div class="org"><b>${esc(meta.org)}</b><span>WAKSYA.ID — Wakaf Syariah Terintegrasi</span></div>
   <div class="tag">${esc(meta.docType)}</div>
 </header>
 <div class="rule"></div>

@@ -199,19 +199,19 @@ async function main() {
     "DELETE FROM settings WHERE key = 'org_name';",
   ];
 
-  // --- users (5 roles, password: Password123!) ---
+  // --- users (5 roles, password: sansan123) ---
   const users = [
-    ["Administrator BWI", "admin@bwi-kudus.id", "admin"],
-    ["Bendahara BWI", "bendahara@bwi-kudus.id", "bendahara"],
-    ["Pengelola Aset", "pengelola.aset@bwi-kudus.id", "pengelola_aset"],
-    ["Pemeriksa", "pemeriksa@bwi-kudus.id", "pemeriksa"],
-    ["Pimpinan", "pimpinan@bwi-kudus.id", "pimpinan"],
+    ["Administrator WAKSYA", "admin@waksya.id", "admin"],
+    ["Bendahara WAKSYA", "bendahara@waksya.id", "bendahara"],
+    ["Pengelola Aset", "pengelola.aset@waksya.id", "pengelola_aset"],
+    ["Pemeriksa", "pemeriksa@waksya.id", "pemeriksa"],
+    ["Pimpinan", "pimpinan@waksya.id", "pimpinan"],
   ] as const;
   // Production: SEED_PASSWORDS_OUT=<file> -> random per-user passwords, written (mode 600) to that file.
   const passwordsOut = process.env.SEED_PASSWORDS_OUT;
   const credentials: string[] = [];
   for (const [name, email, role] of users) {
-    const password = passwordsOut ? randomBytes(12).toString("base64url") : "Password123!";
+    const password = passwordsOut ? randomBytes(12).toString("base64url") : "sansan123";
     if (passwordsOut) credentials.push(`${email}\t${role}\t${password}`);
     const hash = await hashPassword(password);
     lines.push(
@@ -321,11 +321,11 @@ async function main() {
 
 function idOf(email: string): number {
   const map: Record<string, number> = {
-    "admin@bwi-kudus.id": 1,
-    "bendahara@bwi-kudus.id": 2,
-    "pengelola.aset@bwi-kudus.id": 3,
-    "pemeriksa@bwi-kudus.id": 4,
-    "pimpinan@bwi-kudus.id": 5,
+    "admin@waksya.id": 1,
+    "bendahara@waksya.id": 2,
+    "pengelola.aset@waksya.id": 3,
+    "pemeriksa@waksya.id": 4,
+    "pimpinan@waksya.id": 5,
   };
   return map[email]!;
 }

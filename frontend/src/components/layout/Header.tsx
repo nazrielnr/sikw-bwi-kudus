@@ -164,7 +164,7 @@ export function Header() {
         <Breadcrumb className="min-w-0">
           <BreadcrumbList className="flex-nowrap">
             <BreadcrumbItem className="hidden md:inline-flex">
-              <BreadcrumbLink render={<Link to="/" />}>SIKW-BWI</BreadcrumbLink>
+              <BreadcrumbLink render={<Link to="/" />}>WAKSYA.ID</BreadcrumbLink>
             </BreadcrumbItem>
             {crumbs.map((c, i) => {
               const last = i === crumbs.length - 1

@@ -1,6 +1,6 @@
-# SIKW-BWI Kudus — Backend
+# WAKSYA.ID — Backend
 
-Sistem Informasi Keuangan Wakaf BWI Kabupaten Kudus (SIKW-BWI Kudus) — Backend API.
+WAKSYA.ID — Wakaf Syariah Terintegrasi — Backend API.
 
 **Stack**: Hono + Cloudflare Workers + D1 (SQLite) + R2, TypeScript strict, Zod validation, Vitest.
 
@@ -45,15 +45,15 @@ npx wrangler dev --port 8787
 
 Frontend Vite dev berjalan di `http://localhost:5173` (CORS allow-origin via `CORS_ORIGIN` var).
 
-## Akun Seed (password: `Password123!`)
+## Akun Seed (password: `sansan123`)
 
 | Email | Role |
 |---|---|
-| admin@bwi-kudus.id | admin |
-| bendahara@bwi-kudus.id | bendahara |
-| pengelola.aset@bwi-kudus.id | pengelola_aset |
-| pemeriksa@bwi-kudus.id | pemeriksa |
-| pimpinan@bwi-kudus.id | pimpinan |
+| admin@waksya.id | admin |
+| bendahara@waksya.id | bendahara |
+| pengelola.aset@waksya.id | pengelola_aset |
+| pemeriksa@waksya.id | pemeriksa |
+| pimpinan@waksya.id | pimpinan |
 
 ## Alur Verifikasi (contoh)
 
@@ -62,7 +62,7 @@ BASE=http://localhost:8787/api/v1
 
 # login (set cookie `session` HttpOnly)
 curl -c c.txt -X POST $BASE/auth/login -H 'Content-Type: application/json' \
-  -d '{"email":"bendahara@bwi-kudus.id","password":"Password123!"}'
+  -d '{"email":"bendahara@waksya.id","password":"sansan123"}'
 
 # buat penerimaan
 curl -b c.txt -X POST $BASE/transactions -H 'Content-Type: application/json' \

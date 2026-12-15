@@ -207,7 +207,7 @@ export default function UsersPage() {
                       <Input
                         id="user-email"
                         type="email"
-                        placeholder="nama@bwi-kudus.id"
+                        placeholder="nama@waksya.id"
                         {...form.register("email")}
                       />
                     </FieldControl>
@@ -251,7 +251,7 @@ export default function UsersPage() {
                         {...form.register("password")}
                       />
                     </FieldControl>
-                    <FieldDescription>Contoh: Password123!</FieldDescription>
+                    <FieldDescription>Contoh: Sandi123!</FieldDescription>
                     {form.formState.errors.password ? (
                       <FieldError errors={[{ message: form.formState.errors.password.message }]} />
                     ) : null}

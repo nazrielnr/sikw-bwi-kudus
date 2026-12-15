@@ -21,7 +21,7 @@ export function PrintButton({ label = "Cetak / PDF", full = false }: { label?: s
     if (!root) return window.print()
     const isReport = pathname.startsWith("/reports") || pathname.startsWith("/trial-balance")
     printDocument(root, {
-      org: org.data?.name ?? "Badan Wakaf Indonesia Kabupaten Kudus",
+      org: org.data?.name ?? "WAKSYA.ID",
       user: user?.name ?? "-",
       role: user ? roleLabel(user.role) : "",
       signature: SIGNED.some((p) => pathname.startsWith(p)),

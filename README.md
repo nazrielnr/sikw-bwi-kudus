@@ -1,6 +1,6 @@
-# SIKW-BWI Kudus
+# WAKSYA.ID
 
-**Sistem Informasi Keuangan Wakaf BWI Kabupaten Kudus** — aplikasi pencatatan dan pelaporan keuangan wakaf
+**WAKSYA.ID — Wakaf Syariah Terintegrasi** — aplikasi pencatatan dan pelaporan keuangan wakaf
 (transaksi, aset wakaf, akuntansi double-entry, laporan, audit log) dengan alur peran
 admin / bendahara / pengelola aset / pemeriksa / pimpinan.
 
@@ -35,7 +35,7 @@ npm install
 npm run dev             # http://localhost:5173, /api di-proxy ke :8787
 ```
 
-Login dengan akun seed, contoh `admin@bwi-kudus.id` / `Password123!` (tabel lengkap di
+Login dengan akun seed, contoh `admin@waksya.id` / `sansan123` (tabel lengkap di
 [`backend/README.md`](backend/README.md#akun-seed-password-password123)).
 
 ### 3. Video tutorial (opsional)

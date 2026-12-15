@@ -64,17 +64,16 @@ export function AppSidebar() {
           className="flex items-center gap-3 rounded-xl p-1.5 outline-none transition-colors hover:bg-sidebar-accent focus-visible:ring-2 focus-visible:ring-sidebar-ring group-data-[collapsible=icon]:p-0"
         >
           <img
-            src="/logo-bwi.png"
-            alt="Logo BWI"
-            className="size-11 shrink-0 object-contain drop-shadow-sm group-data-[collapsible=icon]:size-9"
+            src="/logo-waksya.png"
+            alt="Logo WAKSYA.ID"
+            className="size-11 shrink-0 rounded-xl bg-white p-1 shadow-sm ring-1 ring-black/5 object-contain group-data-[collapsible=icon]:size-9 group-data-[collapsible=icon]:p-0.5"
           />
           <div className="flex min-w-0 flex-col gap-0.5 group-data-[collapsible=icon]:hidden">
             <span className="truncate text-[15px] leading-none font-semibold tracking-tight text-sidebar-accent-foreground">
-              SIKW-BWI
-              <span className="ml-1.5 font-normal text-sidebar-foreground/60">Kudus</span>
+              WAKSYA<span className="text-[#ec8fa8]">.ID</span>
             </span>
-            <span className="truncate text-[10px] leading-none font-medium tracking-[0.18em] text-sidebar-foreground/55 uppercase">
-              Keuangan Wakaf
+            <span className="truncate text-[11px] leading-none font-medium text-sidebar-foreground/60">
+              Wakaf Syariah Terintegrasi
             </span>
           </div>
         </Link>

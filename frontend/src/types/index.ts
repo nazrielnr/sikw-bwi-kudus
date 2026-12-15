@@ -1,4 +1,4 @@
-// Shared API types matching the SIKW-BWI Kudus backend contract.
+// Shared API types matching the WAKSYA.ID backend contract.
 // Base URL: /api/v1, JSON envelope { success, data } | { success, error }.
 
 export type Role = "admin" | "bendahara" | "pengelola_aset" | "pemeriksa" | "pimpinan"

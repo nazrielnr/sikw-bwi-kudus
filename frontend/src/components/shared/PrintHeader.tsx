@@ -9,10 +9,10 @@ export function PrintHeader() {
   return (
     <div className="print-kop hidden print:block">
       <div className="flex items-center gap-4">
-        <img src="/logo-bwi.png" alt="Logo BWI" className="size-[22mm] shrink-0 object-contain" />
+        <img src="/logo-waksya.png" alt="Logo WAKSYA.ID" className="size-[22mm] shrink-0 object-contain" />
         <div className="flex flex-1 flex-col items-center gap-0.5 text-center leading-tight">
-          <p className="kop-instansi">{org.data?.name ?? "Badan Wakaf Indonesia Kabupaten Kudus"}</p>
-          <p className="kop-sistem">Sistem Informasi Keuangan Wakaf (SIKW-BWI)</p>
+          <p className="kop-instansi">{org.data?.name ?? "WAKSYA.ID"}</p>
+          <p className="kop-sistem">WAKSYA.ID — Wakaf Syariah Terintegrasi</p>
         </div>
         <span className="size-[22mm] shrink-0" aria-hidden />
       </div>

@@ -97,7 +97,7 @@ export default function AssetListPage() {
     <div className="flex flex-col gap-6">
       <PageHeader
         title="Aset Wakaf"
-        description="Tanah, bangunan, dan aset lain yang diamanahkan dan dikelola BWI Kudus."
+        description="Tanah, bangunan, dan aset lain yang diamanahkan dan dikelola melalui WAKSYA.ID."
         actions={
           canCreate ? (
             <Button size="sm" onClick={() => navigate("/assets/new")}>

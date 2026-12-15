@@ -59,7 +59,7 @@ export default function NotesPage() {
     <div className="flex flex-col gap-6">
       <PageHeader
         title="Catatan atas Laporan Keuangan (CALK)"
-        description="Penjelasan, kebijakan akuntansi, dan rincian pos laporan keuangan SIKW-BWI Kudus."
+        description="Penjelasan, kebijakan akuntansi, dan rincian pos laporan keuangan WAKSYA.ID."
         actions={
           canEdit ? (
             <Button onClick={() => setEditing("new")}>

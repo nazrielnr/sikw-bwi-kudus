@@ -213,7 +213,7 @@
   size: A4 portrait;
   margin: 16mm 16mm 20mm;
   @bottom-left {
-    content: "SIKW-BWI Kudus · Dokumen internal";
+    content: "WAKSYA.ID · Dokumen internal";
     font: 7.5pt "Georgia", "Times New Roman", serif;
     color: #666;
     border-top: 0.4pt solid #bbb;
@@ -233,7 +233,7 @@
   size: A4 landscape;
   margin: 14mm 14mm 18mm;
   @bottom-left {
-    content: "SIKW-BWI Kudus · Dokumen internal";
+    content: "WAKSYA.ID · Dokumen internal";
     font: 7.5pt "Georgia", "Times New Roman", serif;
     color: #666;
     border-top: 0.4pt solid #bbb;

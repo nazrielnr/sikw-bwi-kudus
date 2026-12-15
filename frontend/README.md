@@ -1,6 +1,6 @@
-# SIKW-BWI Kudus — Frontend
+# WAKSYA.ID — Frontend
 
-Antarmuka SPA untuk **Sistem Informasi Keuangan Wakaf BWI Kabupaten Kudus**.
+Antarmuka SPA untuk **WAKSYA.ID — Wakaf Syariah Terintegrasi**.
 
 Dibangun dengan **Vite + React 19 + TypeScript (strict) + Tailwind CSS 4 + shadcn/ui (base-nova / Base UI)**, **TanStack Query**, **React Router**, **React Hook Form + Zod**, dan **Recharts**.
 
@@ -24,11 +24,11 @@ npm run preview    # serve hasil build
 
 | Peran             | Email                    | Kata sandi    |
 | ----------------- | ------------------------ | ------------- |
-| Admin             | admin@bwi-kudus.id       | Password123!  |
-| Bendahara         | bendahara@bwi-kudus.id   | Password123!  |
-| Pengelola Aset    | pengelola@bwi-kudus.id   | Password123!  |
-| Pemeriksa         | pemeriksa@bwi-kudus.id   | Password123!  |
-| Pimpinan          | pimpinan@bwi-kudus.id    | Password123!  |
+| Admin             | admin@waksya.id       | sansan123  |
+| Bendahara         | bendahara@waksya.id   | sansan123  |
+| Pengelola Aset    | pengelola.aset@waksya.id  | sansan123  |
+| Pemeriksa         | pemeriksa@waksya.id   | sansan123  |
+| Pimpinan          | pimpinan@waksya.id    | sansan123  |
 
 ## Struktur
 

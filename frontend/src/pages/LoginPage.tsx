@@ -68,12 +68,12 @@ export default function LoginPage() {
         <div className="bg-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_top_left,black,transparent_75%)]" />
         <div className="pointer-events-none absolute -right-24 -bottom-24 size-96 rounded-full bg-sidebar-primary/15 blur-3xl" />
         <div className="relative flex items-center gap-3">
-          <img src="/logo-bwi.png" alt="Logo BWI" className="size-12 object-contain drop-shadow" />
+          <img src="/logo-waksya.png" alt="Logo WAKSYA.ID" className="size-12 rounded-xl bg-white p-1 shadow-sm ring-1 ring-black/5 object-contain" />
           <div className="flex flex-col gap-1">
             <span className="text-lg leading-none font-semibold tracking-tight text-sidebar-accent-foreground">
-              SIKW-BWI <span className="font-normal text-sidebar-foreground/60">Kudus</span>
+              WAKSYA<span className="text-[#ec8fa8]">.ID</span>
             </span>
-            <span className="text-[10px] leading-none font-medium tracking-[0.2em] text-sidebar-foreground/55 uppercase">Sistem Informasi Keuangan Wakaf</span>
+            <span className="text-[10px] leading-none font-medium tracking-[0.2em] text-sidebar-foreground/55 uppercase">Wakaf Syariah Terintegrasi</span>
           </div>
         </div>
         <div className="relative flex max-w-md flex-col gap-8">
@@ -94,7 +94,7 @@ export default function LoginPage() {
           </ul>
         </div>
         <p className="relative text-xs text-sidebar-foreground/50">
-          © Badan Wakaf Indonesia — Perwakilan Kabupaten Kudus
+          © WAKSYA.ID — Wakaf Tertata, Manfaat Mendunia!
         </p>
       </aside>
 
@@ -103,9 +103,9 @@ export default function LoginPage() {
         <div className="flex w-full max-w-sm flex-col gap-8">
           <div className="flex flex-col gap-2">
             <img
-              src="/logo-bwi.png"
-              alt="Logo Badan Wakaf Indonesia"
-              className="mb-2 size-14 object-contain lg:hidden"
+              src="/logo-waksya-full.png"
+              alt="WAKSYA.ID — Wakaf Syariah Terintegrasi"
+              className="mb-2 h-16 w-fit rounded-xl bg-white object-contain px-3 py-2 lg:hidden"
             />
             <h1 className="font-heading text-3xl font-semibold tracking-tight">Selamat datang kembali</h1>
             <p className="text-sm text-muted-foreground">
@@ -121,7 +121,7 @@ export default function LoginPage() {
               <FieldControl>
                 <Input
                   type="email"
-                  placeholder="nama@bwi-kudus.id"
+                  placeholder="nama@waksya.id"
                   autoComplete="email"
                   className="h-10"
                   {...form.register("email")}

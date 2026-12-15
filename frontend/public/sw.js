@@ -1,5 +1,5 @@
-/* SIKW-BWI service worker: offline app shell. API calls are never cached (data & sessions stay live). */
-const VERSION = "v1"
+/* WAKSYA.ID service worker: offline app shell. API calls are never cached (data & sessions stay live). */
+const VERSION = "v2"
 const SHELL = `shell-${VERSION}`
 const ASSETS = `assets-${VERSION}`
 
